@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02 12:51 (中国时间)",
+  "generated_at": "2026-12-03 17:18 (中国时间)",
   "symbols": [
     {
       "symbol": "sh600487",
       "name": "亨通光电",
       "type": "光通信",
       "json": "sh600487.json",
-      "latest_close": 42.75,
+      "latest_close": 42.6,
       "data_source": "tencent",
       "action": "观望",
-      "wave_valid": true
+      "wave_valid": false
     },
     {
       "symbol": "sh600584",
       "name": "长电科技",
       "type": "半导体",
       "json": "sh600584.json",
-      "latest_close": 61.08,
+      "latest_close": 60.9,
       "data_source": "tencent",
       "action": "观望",
       "wave_valid": false
@@ -36,7 +36,7 @@
       "name": "中天科技",
       "type": "光通信",
       "json": "sh600522.json",
-      "latest_close": 24.4,
+      "latest_close": 24.45,
       "data_source": "tencent",
       "action": "观望",
       "wave_valid": false
@@ -46,7 +46,7 @@
       "name": "中际旭创",
       "type": "光模块",
       "json": "sz300308.json",
-      "latest_close": 499.88,
+      "latest_close": 484.13,
       "data_source": "tencent",
       "action": "观望",
       "wave_valid": true
@@ -56,7 +56,7 @@
       "name": "天孚通信",
       "type": "光模块",
       "json": "sz300394.json",
-      "latest_close": 157.09,
+      "latest_close": 158.46,
       "data_source": "tencent",
       "action": "观望",
       "wave_valid": false
@@ -66,10 +66,10 @@
       "name": "科创半导体ETF华夏",
       "type": "ETF",
       "json": "sh588170.json",
-      "latest_close": 0.8,
+      "latest_close": 0.81,
       "data_source": "tencent",
       "action": "观望",
-      "wave_valid": true
+      "wave_valid": false
     },
     {
       "symbol": "sh515880",
